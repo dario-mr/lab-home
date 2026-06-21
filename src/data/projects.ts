@@ -42,14 +42,6 @@ export const projects: Project[] = [
     enabled: false,
   },
   {
-    name: 'Grafana',
-    icon: '/icons/grafana.svg',
-    path: '/grafana/',
-    healthPath: '/grafana/api/health',
-    infoPath: '/grafana/api/health',
-    enabled: true,
-  },
-  {
     name: 'HTMX demo',
     icon: '/icons/htmx-demo.png',
     path: '/htmx-demo/',
@@ -71,6 +63,22 @@ export const projects: Project[] = [
     path: '/wordle-duel/',
     healthPath: '/wordle-duel/health',
     infoPath: '/wordle-duel/info',
+    enabled: true,
+  },
+  {
+    name: 'Function Plotter',
+    icon: '/icons/function-plotter.svg',
+    path: '/function-plotter',
+    healthPath: '/function-plotter/health',
+    infoPath: '/function-plotter/info',
+    enabled: true,
+  },
+  {
+    name: 'Grafana',
+    icon: '/icons/grafana.svg',
+    path: '/grafana/',
+    healthPath: '/grafana/api/health',
+    infoPath: '/grafana/api/health',
     enabled: true,
   },
   {

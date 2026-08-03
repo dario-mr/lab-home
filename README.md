@@ -1,19 +1,19 @@
-# Dario's Lab
+# Lab Home
 
 Homepage of my side projects.
 
-## How to run locally
+## Build
 
-```shell
+```sh
+npm run build
+```
+
+## Run
+
+```sh
 # with real external services
 npm run dev
 
 # with mocked external services
 npm run dev:mock
-```
-
-## How to build
-
-```shell
-npm run build
 ```

@@ -11,7 +11,7 @@ export class ProjectService {
     const entries = await Promise.all(
       enabledProjects.map(async (p) => {
         const [status, version] = await Promise.all([
-          this.getProjectHealth(p.healthPath),
+          this.getProjectHealth(p.healthPath || p.path),
           this.getProjectVersion(p.infoPath),
         ]);
         return [p.path, { status, version }] as const;

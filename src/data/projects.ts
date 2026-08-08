@@ -42,14 +42,6 @@ export const projects: Project[] = [
     enabled: false,
   },
   {
-    name: 'HTMX demo',
-    icon: '/icons/htmx-demo.png',
-    path: '/htmx-demo/',
-    healthPath: '/htmx-demo/actuator/health',
-    infoPath: '/htmx-demo/actuator/info',
-    enabled: false,
-  },
-  {
     name: 'Matrix Conduit',
     icon: '/icons/conduit.svg',
     path: 'https://matrix.dariolab.com/',
@@ -68,9 +60,17 @@ export const projects: Project[] = [
   {
     name: 'Function Plotter',
     icon: '/icons/function-plotter.svg',
-    path: '/function-plotter',
-    healthPath: '/function-plotter/health',
-    infoPath: '/function-plotter/info',
+    path: 'https://dario-mr.github.io/function-plotter/',
+    healthPath: '',
+    infoPath: '',
+    enabled: true,
+  },
+  {
+    name: 'Pocket Basketball',
+    icon: '/icons/pocket-basketball.png',
+    path: 'https://dario-mr.github.io/pocket-basketball/',
+    healthPath: '',
+    infoPath: '',
     enabled: true,
   },
   {

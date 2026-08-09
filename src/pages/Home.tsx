@@ -1,4 +1,5 @@
 import React from 'react';
+import packageJson from '../../package.json';
 import { projects } from '@/data/projects';
 import { Header } from '@/components/header/Header';
 import { ProjectGrid } from '@/components/projects/ProjectGrid';
@@ -57,6 +58,10 @@ export default function Home() {
             )}
           </div>
         )}
+
+        <footer className="mt-8 text-center text-sm text-base-content/60">
+          v{packageJson.version}
+        </footer>
       </div>
     </main>
   );

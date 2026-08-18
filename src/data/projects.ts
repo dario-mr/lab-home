@@ -60,7 +60,7 @@ export const projects: Project[] = [
   {
     name: 'Function Plotter',
     icon: '/icons/function-plotter.svg',
-    path: 'https://dario-mr.github.io/function-plotter/',
+    path: 'https://plotter.dariolab.com/',
     healthPath: '',
     infoPath: '',
     enabled: true,
@@ -68,7 +68,7 @@ export const projects: Project[] = [
   {
     name: 'Pocket Basketball',
     icon: '/icons/pocket-basketball.png',
-    path: 'https://dario-mr.github.io/pocket-basketball/',
+    path: 'https://basketball.dariolab.com/',
     healthPath: '',
     infoPath: '',
     enabled: true,

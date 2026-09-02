@@ -52,9 +52,9 @@ export const projects: Project[] = [
   {
     name: 'Wordle Duel',
     icon: '/icons/wordle-duel.png',
-    path: '/wordle-duel/',
-    healthPath: '/wordle-duel/health',
-    infoPath: '/wordle-duel/info',
+    path: 'https://wordle-duel.dariolab.com/',
+    healthPath: 'https://wordle-duel.dariolab.com/health',
+    infoPath: 'https://wordle-duel.dariolab.com/info',
     enabled: true,
   },
   {

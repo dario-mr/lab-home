@@ -84,8 +84,8 @@ export const projects: Project[] = [
   {
     name: 'Headlamp',
     icon: '/icons/headlamp.png',
-    path: '/dashboard/',
-    healthPath: '/dashboard/config',
+    path: 'https://headlamp.dariolab.com/',
+    healthPath: 'https://headlamp.dariolab.com/config',
     infoPath: '',
     enabled: true,
   },

@@ -76,9 +76,9 @@ export const projects: Project[] = [
   {
     name: 'Grafana',
     icon: '/icons/grafana.svg',
-    path: '/grafana/',
-    healthPath: '/grafana/api/health',
-    infoPath: '/grafana/api/health',
+    path: 'https://grafana.dariolab.com/',
+    healthPath: 'https://grafana.dariolab.com/api/health',
+    infoPath: 'https://grafana.dariolab.com/api/health',
     enabled: true,
   },
   {

@@ -74,6 +74,14 @@ export const projects: Project[] = [
     enabled: true,
   },
   {
+    name: 'Press Lab',
+    icon: '/icons/press-lab.svg',
+    path: 'https://press-lab.dariolab.com/',
+    healthPath: '',
+    infoPath: '',
+    enabled: true,
+  },
+  {
     name: 'Grafana',
     icon: '/icons/grafana.svg',
     path: 'https://grafana.dariolab.com/',

@@ -2,6 +2,10 @@
 
 Homepage of my side projects.
 
+## Requirements
+
+Node 26, matching the Docker build image.
+
 ## Build
 
 ```sh
